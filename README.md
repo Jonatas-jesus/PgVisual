@@ -144,8 +144,8 @@ Windows, Visual Studio 2022 atualizado com a carga de trabalho **Desenvolvimento
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/Jonatas-jesus/atv_final.git
-cd atv_final
+git clone https://github.com/Jonatas-jesus/PgVisual.git
+cd PgVisual
 ```
 
 ### 2. Configurar o banco de dados
