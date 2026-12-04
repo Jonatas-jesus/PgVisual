@@ -220,4 +220,6 @@ Na versão atual, as promoções podem ser cadastradas e associadas a produtos, 
 
 ## Repositório
 
-[github.com/Jonatas-jesus/atv_final](https://github.com/Jonatas-jesus/atv_final)
+## Repositório
+
+[PgVisual - GitHub](https://github.com/Jonatas-jesus/PgVisual)
